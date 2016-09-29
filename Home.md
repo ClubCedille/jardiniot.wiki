@@ -1,4 +1,4 @@
 Welcome to the jardiniot wiki!  
 -----
 
-* [[Document de vision|document-vision]]
+* [[Document de vision|Document de vision]]
