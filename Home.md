@@ -2,3 +2,4 @@ Welcome to the jardiniot wiki!
 -----
 
 * [[Document de vision|Document de vision]]
+* [[Misc et idees general|misc]]
