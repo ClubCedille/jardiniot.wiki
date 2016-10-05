@@ -2,7 +2,7 @@
 
 ## Systèmes IoT
 
-### [Blynk](https://blynk.cc)
+### [Blynk](http://blynk.cc)
 
 #### Résumé
 
@@ -20,7 +20,7 @@
 
 #### Inconvéniants
 
-### [7sensors](https://7sensors.com)
+### [7sensors](http://7sensors.com)
 
 #### Résumé
 
