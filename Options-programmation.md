@@ -28,3 +28,5 @@ Ce logiciel est exécuté sur le serveur et roule en permanence. Ce logiciel pou
 ## Puces
 Si on doit programmer des puces, le langage utilisé sera sûrement le C. 
 
+## Alternative
+Pour le serveur et le site web, on pourrait utiliser une backend qui fonctionne sur un langage comme Python. Le logiciel de contrôle pourrait être codé en Python et y être intégré, sauf que celui-ci devra toujours continuer à rouler en parallèle pour qu'il puisse prendre des décisions. Cela évite qu'on utilise des fichiers de variables. 
