@@ -1,10 +1,10 @@
-+
-utilisabilité : accessible aussi rapidement que possible pour mr et madame tout le monde
+`+`
+utilisabilité : accessible aussi  rapidement que possible pour mr et madame tout le monde
 robustesse : éviter les dégâts physiques parce que ça peut en causer des considérables
 maintenabilité : que ça se répare facilement. Que les pièces soient peu dispendieuses.
 extensibilité : possibilité d'y ajouter des addons. ex : permettre d'autres formats. Avoir un serveur pour plusieurs "place où mettre la terre".
 
-- (moins important)
+`- (moins important)`
 sécurité : communication par câble. Peu de données confidentielles....
 performance : peut de ressource sont utilisés. Pour ce qui est du seuil de performance, je parlerais plutot de fiabilité.
 
