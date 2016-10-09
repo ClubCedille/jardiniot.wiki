@@ -6,6 +6,6 @@
 
 `- (moins important)`
 * sécurité : communication par câble. Peu de données confidentielles.... Du moins, si l'internet ou le * wifi sont considérés; dans ces cas, il faut réévaluer cet attribut.
-* performance : peut de ressource sont utilisés. Pour ce qui est du seuil de performance, je parlerais plutôt de fiabilité.
+* performance : peu de ressources sont utilisées. Pour ce qui est du seuil de performance, je parlerais plutôt de fiabilité.
 
 Pour ce qui est de la fiabilité, en fait, ça fait parti du principe que si le système n'est pas fiable si ce n'est que pour produire de la nourriture que ça va être un échec assuré. Avec la robustesse, s'assurer que les composantes sont solides, remplaçables et que la construction soit simple pour faciliter la reproduction. Alors, éviter les pièces personnalisés si possible.
