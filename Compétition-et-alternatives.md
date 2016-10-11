@@ -20,9 +20,9 @@ Système hydroponique ouvert.
 
 **Éclairage:**
 
-- Software controlled.
+- Software controlled
 - Meanwell HLG-320 powersupply 24v
-- 12pcs/bar Cree White 5000k, 6pcs/bar blue 460nm, 6pcs/bar red 660nm. 60 Watts / Bar.
+- 12pcs/bar Cree White 5000k, 6pcs/bar blue 460nm, 6pcs/bar red 660nm. 60 Watts / Bar
 
 **Sceau:**
 
@@ -35,7 +35,7 @@ Système hydroponique ouvert.
 
 - Contrôle de 3 à 5 sceaux
 - Eternet RJ45
-- Sensors:
+- Capteurs:
 
 pH Probe
 – Sealed, Gel Filled
