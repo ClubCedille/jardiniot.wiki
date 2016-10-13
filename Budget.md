@@ -1,6 +1,3 @@
-# Budget
-
-***
 ## Physique
 | Composante    | Quantité      | Prix (unitaire)| Prix Total    |
 | ------------- | ------------- | -------------- | ------------- |
@@ -22,10 +19,28 @@
 | ------------- | ------------- | -------------- | ------------- |
 | ESP8266       | 4             |8.91$           | 35.64$        |
 | Smart Plug    | 2             |20.00$ (US)     | 52.79$ (CAD)  |
-| Termometer Prob| 1             |8.95$          | 8.95$         |
-| Water level prob| 1             |0.30$          | 0.30$         |
+| Termometer Prob| 1            |8.95$           | 8.95$         |
+| Water level prob| 1           |0.30$           | 0.30$         |
+| PH Prob       | 1             |37.82$          | 37.82$        |
+| Misc Parts    | 1             |20.00$          | 20.00$        |
+| Total         | NA            | NA             | 155.50$       |
+
+## AVIS
+
+Je n'ai pas pris le temps de vérifier des options plus ou moins cher que celles proposées. Afin de réduire le temps de recherche, j'y suis allez avec les premiers résultats canadien que j'ai trouvé. Il est très probable que nous pussions faire des économies sur plusieurs composantes. Pour cette raison j'ai fais une estimation basse, moyenne, et haute.
 
 
+## Totaux
+
+| Physique      | Électronique  | Taxes (15%)    | Shipping (2%) | Pertes (10%)  | Total         |
+| ------------- | ------------- | -------------- | ------------- | ------------- | ------------- |
+| 124.17$       | 155.50$       | 41.95$         | 5.65$         | 28.27$        | 355.54$       |
+
+## Estimation finale du budget
+
+| Low           | Average       | High           |
+| ------------- | ------------- | -------------- |
+| 248.88$       | 355.54$       | 462.20$        | 
 
 ## References
 
@@ -56,3 +71,5 @@
 [Termometer Prob](https://www.buyapi.ca/product/ds18b20-digital-temperature-sensor-5-pack/)
 
 [Water level prob](http://www.digikey.ca/product-detail/en/fairchild-semiconductor/BC548/BC548-ND/979457)
+
+[PH Probe](http://www.robotshop.com/ca/en/gravity-analog-ph-meter-kit.html)
