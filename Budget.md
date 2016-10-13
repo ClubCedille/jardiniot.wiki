@@ -1,3 +1,7 @@
+## AVIS
+
+Je n'ai pas pris le temps de vérifier des options plus ou moins cher que celles proposées. Afin de réduire le temps de recherche, j'y suis allez avec les premiers résultats canadien que j'ai trouvé. Il est très probable que nous pussions faire des économies sur plusieurs composantes. Pour cette raison j'ai fais une estimation basse, moyenne, et haute.
+
 ## Physique
 | Composante    | Quantité      | Prix (unitaire)| Prix Total    |
 | ------------- | ------------- | -------------- | ------------- |
@@ -24,10 +28,6 @@
 | PH Prob       | 1             |37.82$          | 37.82$        |
 | Misc Parts    | 1             |20.00$          | 20.00$        |
 | Total         | NA            | NA             | 155.50$       |
-
-## AVIS
-
-Je n'ai pas pris le temps de vérifier des options plus ou moins cher que celles proposées. Afin de réduire le temps de recherche, j'y suis allez avec les premiers résultats canadien que j'ai trouvé. Il est très probable que nous pussions faire des économies sur plusieurs composantes. Pour cette raison j'ai fais une estimation basse, moyenne, et haute.
 
 
 ## Totaux
