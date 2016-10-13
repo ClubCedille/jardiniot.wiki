@@ -16,7 +16,18 @@
 | Coude 90°     | 1             |5.09$           | 5.09$         |
 | Total         | NA            | NA             | 124.17$         |
 
-References:
+## Électronique
+
+| Composante    | Quantité      | Prix (unitaire)| Prix Total    |
+| ------------- | ------------- | -------------- | ------------- |
+| ESP8266       | 4             |8.91$           | 35.64$        |
+| Smart Plug    | 2             |20.00$ (US)     | 52.79$ (CAD)  |
+| Termometer Prob| 1             |8.95$          | 8.95$         |
+| Water level prob| 1             |0.30$          | 0.30$         |
+
+
+
+## References
 
 [Buckets](https://www.homedepot.ca/en/home/p.19l5-gallon---white-food-approved-bucket.1000784675.html?autoSuggest=pip)
 
@@ -38,13 +49,10 @@ References:
 
 [90 Elbow](https://www.homedepot.ca/en/home/p.2-in-abs-long-turn-90-degree-elbow-h-x-h.1000116334.html)
 
-## Électronique
-
-| Composante    | Quantité      | Prix (unitaire)| Prix Total    |
-| ------------- | ------------- | -------------- | ------------- |
-| ESP8266       | 4             |8.91$           | 35.64$        |
-
-
 [ESP8266](http://www.robotshop.com/ca/en/wifi-serial-transceiver-module-esp8266.html)
 
+[Smart Plug](https://www.aliexpress.com/store/product/New-Kankun-Smart-Wifi-Plug-Remote-Control-Socket-Wireless-Switch-Intelligent-Smart-Device-Control-through-andoid/129132_1819389083.html)
 
+[Termometer Prob](https://www.buyapi.ca/product/ds18b20-digital-temperature-sensor-5-pack/)
+
+[Water level prob](http://www.digikey.ca/product-detail/en/fairchild-semiconductor/BC548/BC548-ND/979457)
