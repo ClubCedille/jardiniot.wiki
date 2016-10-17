@@ -51,7 +51,7 @@ Nom              | Prix   | Pins (GPIO) | Connecteurs | Firmware
 WeMos D1 mini    | 4.00$  | 16 (9)      | USB micro   | Arduino/NodeMCU
 LoLin V3 NodeMCu | 2.80$  | 30 (11)     | USB micro   | Arduino/NodeMCU
 SparkFun ESP8266 | 15.95$ | 20 (10)     | Serial      | Arduino
-Adafruit HUZZAH<br>ESP8266 Breakout | 9.95$ | 14 (9) | Arduino
+Adafruit HUZZAH<br>ESP8266 Breakout | 9.95$ | 14 (9) | USB micro | Arduino
 
 
 ### Sensors
