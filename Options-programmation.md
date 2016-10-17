@@ -26,7 +26,8 @@ C'est le logiciel qui s'occupe de contrôler les ventilateurs et la lampe. Il li
 Ce logiciel est exécuté sur le serveur et roule en permanence. Ce logiciel pourrait être écrit en C++. 
 
 ## Puces
-Si on doit programmer des puces, le langage utilisé sera sûrement le C. 
+Les microcontrôleurs auront probablement un firmware Arduino, donc le programme sera écrit en C. 
+Alternativement, certains microcontrôleurs sont compatibles avec NodeMCU (lua).
 
 ## Alternative
 Pour le serveur et le site web, on pourrait utiliser une backend qui fonctionne sur un langage comme Python. Le logiciel de contrôle pourrait être codé en Python et y être intégré, sauf que celui-ci devra toujours continuer à rouler en parallèle pour qu'il puisse prendre des décisions. Cela évite qu'on utilise des fichiers de variables. 
