@@ -13,5 +13,5 @@ Voir le gabarit dans le drive de `cedille > projets > gabarits et canevas > Gaba
 * [[Glossaire|Glossaire]]
 * [[Compétition et alternatives|Compétition et alternatives]]
 * [[Fonctionnalités|Fonctionnalités]]
-* [[Attributs de qualités]]
+* [[Attribut de qualité]]
 * [[Difficultés|Difficultés]]
