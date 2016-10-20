@@ -7,7 +7,7 @@ Le potentiel hydrogène de l'eau doit être contrôlé sinon les plantes peuvent
 http://www.cannagardening.ca/fr-ca/le_ph_lacidite_leffet_de_lacidite_sur_vos_plantes
 
 # Régulation de l'engrais
- * Réguler la quantité d'engrais
+ * Réguler la quantité d'engrais.
 
 Le système permettra une balance entre l'eau et la quantité d'engrais afin d'éviter qu'on ait à faire une vidange trop souvent.
 
