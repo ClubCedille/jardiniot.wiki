@@ -1,0 +1,1 @@
+![Schema JardnIOT](https://github.com/ClubCedille/jardiniot/blob/master/Garden-IOT.png)
