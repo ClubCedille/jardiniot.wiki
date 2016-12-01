@@ -1,8 +1,10 @@
 ## Serveur
-Le serveur serait un Raspberry Pi. On pourrait utiliser un Pi Zero, mais il faut aussi acheter les GPIO headers, car les pins ne sont pas incluses sur ce modèle. On pourra accéder à ce serveur afin de modifier nos préférences et connaître l'état de notre ou nos plantes. 
+Le serveur peut être n'importe quel ordinateur sur lequel on peut faire fonctionner du Python. Il faut aussi qu'il soit capable de se connecter sur un réseau. On pourra accéder à ce serveur afin de modifier nos préférences et connaître l'état de notre ou nos plantes. 
+
+Le serveur Python sera fait en utilisant Pyramid. On prévoit suivre l'architecture MVC. 
 
 ## Accès aux contrôles
-Il y a un interface d'accès pour envoyer des commandes au serveur. On se connecte sur le serveur et si c'est un serveur PHP, on peut utiliser un formulaire pour modifier nos préférences qui seront écrites dans des fichiers de configuration. Chaque fichier de configuration porte le nom de la propriété et il contient la valeur de celle-ci. 
+Il y a un interface d'accès pour envoyer des commandes au serveur. On se connecte sur le serveur, on peut utiliser un formulaire pour modifier nos préférences qui seront écrites dans des fichiers de configuration. Chaque fichier de configuration porte le nom de la propriété et il contient la valeur de celle-ci. 
 
 Voici un croquis d'une page qu'on devrait voir lorsqu'on se connectera à l'adresse IP du serveur à partir d'un navigateur web:
 ```
@@ -28,6 +30,3 @@ Ce logiciel est exécuté sur le serveur et roule en permanence. Ce logiciel pou
 ## Puces
 Les microcontrôleurs auront probablement un firmware Arduino, donc le programme sera écrit en C. 
 Alternativement, certains microcontrôleurs sont compatibles avec NodeMCU (lua).
-
-## Alternative
-Pour le serveur et le site web, on pourrait utiliser une backend qui fonctionne sur un langage comme Python. Le logiciel de contrôle pourrait être codé en Python et y être intégré, sauf que celui-ci devra toujours continuer à rouler en parallèle pour qu'il puisse prendre des décisions. Cela évite qu'on utilise des fichiers de variables. 
