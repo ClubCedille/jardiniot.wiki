@@ -52,7 +52,17 @@ Se connecter à l'IP de `STAIP` au port 8080
 
 Par exemple, dans le browser, se connecter à: `http://192.168.1.127:8080/`
 
-Un message d'entête HTTP s'affichera dans le Serial Monitor. 
+Un message d'entête HTTP s'affichera dans le Serial Monitor, similaire à ceci:
+```
+IPD,0,326:GET / HTTP/1.1
+Host: 192.168.1.127:8080
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:50.0) Gecko/20100101 Firefox/50.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+```
 
 Obtenir le `id` de la connexion: 
 ```
