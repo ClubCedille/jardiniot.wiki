@@ -78,3 +78,8 @@ Vous n'avez pas les droits d'accès pour votre port de communication. Exécuter 
 #### Pourquoi cette section est-elle importante?
 
 Parce que ça vous évite de refaire toute la recherche que Charles a faite. Évidemment, dans la vie il faut être débrouillard et savoir utiliser Google, mais faire de la documentation ça sauve du temps aux autres. Ce projet et open-source et vise à aider les autres. Il leur faudra de la documentation à eux aussi pour modifier le projet à l’accommoder à leurs besoins. 
+
+# Références:
+
+* Fonctions Arduino: https://www.arduino.cc/en/Reference/HomePage
+* Commandes AT: https://www.itead.cc/wiki/ESP8266_Serial_WIFI_Module
