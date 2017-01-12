@@ -1,6 +1,6 @@
 # Introduction
 
-Ce tutoriel vous permettra de travailler sur l'électronique et de faire de la programmation sans avoir à maîtriser tous les principes de base de l'électronique et du Arduino. Vous pourrez ainsi travailler avec le Arduino Mega 2560, le Huzzah ESP8266 et le DHT-22 sans problème. 
+Ce tutoriel vous permettra de travailler sur l'électronique et de faire de la programmation sans avoir à maîtriser tous les principes de base de l'électronique et du Arduino. Vous pourrez ainsi travailler avec le Arduino Mega 2560, le Huzzah ESP8266 et le DHT22 sans problème. 
 
 # Outils utilisés
 
@@ -9,13 +9,13 @@ Ce tutoriel vous permettra de travailler sur l'électronique et de faire de la p
 * Un breadboard
 * Un Arduino (Arduino Mega 2560 ou autre)
 * Un Huzzah ESP8266 - sert au Wi-Fi
-* Un DHT-22 - senseur pour la température et l'humidité
+* Un DHT22 - senseur pour la température et l'humidité
 
 Le breadboard sert à connecter l'électronique ensemble. Le Arduino est l'outil utilisé pour communiquer avec les modules connectés aux breadboard à l'aide des fils qui y sont connectés. 
 
 ![2017-01-11-222450](https://cloud.githubusercontent.com/assets/6194072/21876596/2de82d7c-d852-11e6-8709-2705ec9b5daa.jpg)
 
-Notes: Le R dans RX3 veut dire Receive et le T dans TX3 veut dire Transfert 
+Notes: Le R dans RX3 veut dire "Receive" et le T dans TX3 veut dire "Transfert" 
 
 # Installer l'IDE pour le Arduino (sur Linux)
 
@@ -67,14 +67,14 @@ Avec l'exemple ci-dessus, vous pouvez communiquer avec le Arduino par le `Serial
 
 # FAQ
 
-* Mon Arduino n'est pas détecté par l'IDE
+#### Mon Arduino n'est pas détecté par l'IDE
 
 Fermez l'IDE et rouvrez le. 
 
-* J'obtiens l'erreur `avrdude: ser_open(): can't open device "/dev/ttyACM1": Permission denied`
+#### J'obtiens l'erreur `avrdude: ser_open(): can't open device "/dev/ttyACM1": Permission denied`
 
 Vous n'avez pas les droits d'accès pour votre port de communication. Exécuter la commande `sudo chmod 666 /dev/ttyACM1` sur le même port que celui inscrit dans le message d'erreur. 
 
-* Pourquoi cette section est-elle importante?
+#### Pourquoi cette section est-elle importante?
 
 Parce que ça vous évite de refaire toute la recherche que Charles a faite. Évidemment, dans la vie il faut être débrouillard et savoir utiliser Google, mais faire de la documentation ça sauve du temps aux autres. Ce projet et open-source et vise à aider les autres. Il leur faudra de la documentation à eux aussi pour modifier le projet à l’accommoder à leurs besoins. 
