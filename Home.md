@@ -5,5 +5,3 @@ Welcome to the jardiniot wiki!
 * [[Misc et idees generales|misc]]
 * [[Schémas|schema]]
 * [[Documentation pour l'électronique|Électronique]]
-
-Le serveur web est disponible ici: https://github.com/AXDOOMER/Jardiniot-serveur-web
