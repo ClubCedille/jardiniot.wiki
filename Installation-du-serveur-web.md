@@ -1,9 +1,9 @@
 ## Table des matières
 
-1 Mise en place du serveur MQTT
-2 Mise en place du serveur PostgreSQL
-2 Mise en place du connecteur MQTT-PostgreSQL
-3 Mise en place de l'API
+1. Mise en place du serveur MQTT
+2. Mise en place du serveur PostgreSQL
+3. Mise en place du connecteur MQTT-PostgreSQL
+4. Mise en place de l'API
 
 ### Mise en place du serveur MQTT
 
