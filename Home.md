@@ -1,4 +1,4 @@
-Welcome to the jardiniot wiki!  
+Bienvenu sur le wiki de JardinIOT!  
 -----
 
 * [[Document de vision|Document de vision]]
@@ -6,3 +6,4 @@ Welcome to the jardiniot wiki!
 * [[Schémas|schema]]
 * [[Interface web|Interface web]]
 * [[Documentation pour l'électronique|Électronique]]
+* [[Installation du serveur web|Installation du serveur web]]
