@@ -1,4 +1,4 @@
-Bienvenu sur le wiki de JardinIOT!  
+Bienvenue sur le wiki de JardinIoT!  
 -----
 
 * [[Document de vision|Document de vision]]
