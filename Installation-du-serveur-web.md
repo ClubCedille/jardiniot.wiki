@@ -1,9 +1,8 @@
 ## Table des matières
 
 1. Mise en place du serveur MQTT
-2. Mise en place du serveur PostgreSQL
-3. Mise en place du connecteur MQTT-PostgreSQL
-4. Mise en place de l'API
+2. Mise en place du connecteur MQTT-BD
+3. Mise en place de l'API
 
 ### Mise en place du serveur MQTT
 
@@ -22,26 +21,20 @@ Par défaut, le serveur Mosquitto roule sur le port 1883. On peut se servir du c
 Lors de l'ajout d'un nouveau client MQTT dans MQTTBox, il est important de spécifier l'IP du serveur, son port et le protocole à utiliser (WebSockets est sélectionné par défaut, il faut sélectionner mqtt tcp).
 
 
-### Mise en place du connecteur MQTT-PostgreSQL
-
-- Debian/Ubuntu: `sudo apt-get install postgresql-9.4 postgresql-client-9.4`
-- OSX/macOS avec Homebrew: `brew install postgresql`
-- Autres/Plus d'infos: [https://www.postgresql.org/download/](https://www.postgresql.org/download/)
-
-Ensuite:
+### Mise en place du connecteur MQTT-BD
 
 ```sh
-su postgres
-psql -f [fichier de génération de la BD] postgres
+cd jardiniot/serveur-web/api/
+npm install sqlite3 mqtt
+node connector.js
 ```
-(N.-B.: Ces étapes vont bientôt changer puisque le fichier de génération de la BD va être modifié.)
 
-### Mise en place du connecteur MQTT-PostgreSQL
-
-Il faut s'assurer que Node.JS soit installé. Ensuite, il faut modifier les informations de connexion dans le fichier `connector.js` (elles se trouvent dans l'en-tête du fichier).
-
-Finalement: `node connector.js`
+(N.-B.: Il faut modifier les infos de connexion au serveur MQTT dans le header du fichier connector.js)
 
 ### Mise en place de l'API
 
-`node api.js`
+```sh
+cd jardiniot/serveur-web/api/
+npm install sqlite3 #si ce n'est pas déjà fait
+node api.js
+```
