@@ -4,7 +4,7 @@ Voir le gabarit dans le drive de `cedille > projets > gabarits et canevas > Gaba
 * [[Description du projet|Description du projet]]
 * [[Objectifs|Objectifs]]
 * [[Contexte|Contexte]]
-* [[Services|[Services]]
+* [[Services|Services]]
 * [[Options électroniques|Options électroniques]]
 * [[Options programmation|Options programmation]]
 * [[Itérations|Itérations]]
