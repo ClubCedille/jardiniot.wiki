@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki de JardinIOT
 
-Lien vers le document du projet dans le Google Drive de CEDILLE: [Cliquez ici](https://drive.google.com/drive/folders/0B0DduEGmSsNieVdGSDFKSUpCbGc)
+Lien vers le dossier du projet dans le Google Drive de CEDILLE: [Cliquez ici](https://drive.google.com/drive/folders/0B0DduEGmSsNieVdGSDFKSUpCbGc)
 
 ## Conception
 - [Document de vision](Document-de-vision)
