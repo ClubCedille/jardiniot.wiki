@@ -16,5 +16,4 @@ Lien vers le document du projet dans le Google Drive de CEDILLE: [Cliquez ici](h
 - [Structure de l'API](Structure-de-l'API)
 
 ## Communication API <--> ESP
-- [Liste des commandes pour le ESP](Liste-des-commandes-pour-le-ESP)
 - [Connectivité entre ESP et API (MQTT)](Connectivité-entre-ESP-et-API-(MQTT))
