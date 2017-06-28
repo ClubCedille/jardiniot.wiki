@@ -7,6 +7,9 @@ Soudures derrière la board
 Voici un grand plan sur où sont connectés les ventilateurs
 ![100b1020](https://user-images.githubusercontent.com/6194072/27569654-b2fe2268-5ac6-11e7-84d8-2c85d520ca18.JPG)
 
+La board est alimentée par du 12V et cela sert aux ventilateurs
+![20170627_231652](https://user-images.githubusercontent.com/6194072/27619499-ceb6adca-5b90-11e7-9c9e-1387171ef11a.jpg)
+
 Vue des connexions au Arduino: Le data en avant plan et derrière l'alimentation électrique
 ![100_1001](https://user-images.githubusercontent.com/6194072/27569591-586d9e14-5ac6-11e7-84e3-aae1b1a8ca52.JPG)
 
