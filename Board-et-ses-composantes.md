@@ -6,3 +6,5 @@
 ![20170511_221655](https://cloud.githubusercontent.com/assets/6194072/25982751/25ca7ef6-36ad-11e7-8fcb-2286297b400c.jpg)
 ![20170511_221703](https://cloud.githubusercontent.com/assets/6194072/25982752/25d067d0-36ad-11e7-8aab-91e9d135dbfa.jpg)
 ![20170512_003927](https://cloud.githubusercontent.com/assets/6194072/25983893/79d5aa04-36b5-11e7-9fc1-2f23d86db78f.jpg)
+
+Voir plus de photos qui sont plus à jour [ici](https://github.com/ClubCedille/jardiniot/issues/49#issuecomment-311242927).
