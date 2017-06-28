@@ -1,5 +1,3 @@
-# Structure de l'API
-
 ## Description sommaire
 L'API sert des données via HTTP et communique au ESP via MQTT pour actualiser les valeurs des sensors dans la base de données + envoie les commandes reçues au ESP. (Voir [Connectivité entre ESP et API (MQTT)](https://github.com/ClubCedille/jardiniot/wiki/Connectivit%C3%A9-entre-ESP-et-API-(MQTT)))
 
