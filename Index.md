@@ -1,5 +1,3 @@
-# JardinIoT Wiki
-
 ## Conception
 - [Modèle du domaine]()
 - [Schémas]()
