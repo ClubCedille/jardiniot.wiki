@@ -23,3 +23,10 @@ monde peut y trouver son compte.
  * Fournir un modèle de base sur lequel la communauté peut étendre
  * Fournir une avenue dans le domaine du jardinage intérieur, aux hackers et aux gens qui aiment construire eux meme leurs choses
  * Fournir des gabarits de base tout en gardant le modèle extensible permettant à la communauté de fournir leurs propres gabarits
+
+# Fonctionnalités 
+
+* Filtration et contrôle du [pH](http://www.cannagardening.ca/fr-ca/le_ph_lacidite_leffet_de_lacidite_sur_vos_plantes) de l'eau
+* Régulation de l'engrais
+** Ventilation (Régulariser la température et l'humidité)
+* Éclairage
