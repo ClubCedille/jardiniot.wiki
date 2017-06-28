@@ -1,10 +1,23 @@
-![20170511_221403](https://cloud.githubusercontent.com/assets/6194072/25982747/25a39c50-36ad-11e7-8eb2-0857c1bf2b57.jpg)
-![20170511_221426](https://cloud.githubusercontent.com/assets/6194072/25982746/25a34d36-36ad-11e7-9900-38ed041a270e.jpg)
-![20170511_221512](https://cloud.githubusercontent.com/assets/6194072/25982749/25bee424-36ad-11e7-96ef-a42c5d190988.jpg)
-![20170511_221528](https://cloud.githubusercontent.com/assets/6194072/25982748/25bdeef2-36ad-11e7-9326-9b09caf71ce9.jpg)
-![20170511_221640](https://cloud.githubusercontent.com/assets/6194072/25982750/25c898b6-36ad-11e7-884f-511c884d54a0.jpg)
-![20170511_221655](https://cloud.githubusercontent.com/assets/6194072/25982751/25ca7ef6-36ad-11e7-8fcb-2286297b400c.jpg)
-![20170511_221703](https://cloud.githubusercontent.com/assets/6194072/25982752/25d067d0-36ad-11e7-8aab-91e9d135dbfa.jpg)
+Vue générale
+![100b1030](https://user-images.githubusercontent.com/6194072/27569619-77e15bdc-5ac6-11e7-8eaf-ccd755f281f3.JPG)
+
+Soudures derrière la board
 ![20170512_003927](https://cloud.githubusercontent.com/assets/6194072/25983893/79d5aa04-36b5-11e7-9fc1-2f23d86db78f.jpg)
 
-Voir plus de photos qui sont plus à jour [ici](https://github.com/ClubCedille/jardiniot/issues/49#issuecomment-311242927).
+Voici un grand plan sur où sont connectés les ventilateurs
+![100b1020](https://user-images.githubusercontent.com/6194072/27569654-b2fe2268-5ac6-11e7-84d8-2c85d520ca18.JPG)
+
+Vue des connexions au Arduino: Le data en avant plan et derrière l'alimentation électrique
+![100_1001](https://user-images.githubusercontent.com/6194072/27569591-586d9e14-5ac6-11e7-84e3-aae1b1a8ca52.JPG)
+
+Les fils connectés au ESP
+![100_1000](https://user-images.githubusercontent.com/6194072/27569600-605a8f24-5ac6-11e7-832a-4cd6436e6b83.JPG)
+
+Les senseurs et les DELs sont tous connectés ici pour le data
+![100b0990](https://user-images.githubusercontent.com/6194072/27569624-7df4095c-5ac6-11e7-850b-816ecd11edf9.JPG)
+
+Agencement des DELs
+![20170511_221655](https://cloud.githubusercontent.com/assets/6194072/25982751/25ca7ef6-36ad-11e7-8fcb-2286297b400c.jpg)
+
+Vue d'où l'alimentation électrique est faite à partir du Arduino
+![100b1050](https://user-images.githubusercontent.com/6194072/27569645-a441bf64-5ac6-11e7-9714-94885028760d.JPG)
