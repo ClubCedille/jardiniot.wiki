@@ -6,7 +6,7 @@
 
 ## Côté électronique
 - [Photos du montage](Board-et-ses-composantes)
-- [Communication ESP8266](Communication-ESP8266)
+- [Communication ESP8266](Flasher-le-ESP8266)
 
 ## Côté serveur (backend)
 - [Structure de l'API](Structure-de-l'API)
