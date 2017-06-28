@@ -5,7 +5,7 @@
 - [Cas d'utilisation - Prototype d'interface](Cas-utilisation-Prototype-interface)
 
 ## Côté électronique
-- [Photos du montage](Board-et-ses-composantes)
+- [Photos du montage](Composantes-électroniques)
 - [Communication ESP8266](Flasher-le-ESP8266)
 
 ## Côté serveur (backend)
