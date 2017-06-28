@@ -11,4 +11,5 @@
 - [Structure de l'API](Structure-de-l'API)
 
 ## Communication API <--> ESP
-- [Liste des commandes](Liste-des-commandes)
+- [Liste des commandes pour le ESP](Liste-des-commandes-pour-le-ESP)
+- [Connectivité entre ESP et API (MQTT)](Connectivité-entre-ESP-et-API-(MQTT))
