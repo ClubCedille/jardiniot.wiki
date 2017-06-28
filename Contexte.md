@@ -28,5 +28,6 @@ monde peut y trouver son compte.
 
 * Filtration et contrôle du [pH](http://www.cannagardening.ca/fr-ca/le_ph_lacidite_leffet_de_lacidite_sur_vos_plantes) de l'eau
 * Régulation de l'engrais
-** Ventilation (Régulariser la température et l'humidité)
+
+* Ventilation (Régulariser la température et l'humidité)
 * Éclairage
