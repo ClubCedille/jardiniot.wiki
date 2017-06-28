@@ -1,10 +1,16 @@
-Bienvenue sur le wiki de JardinIoT!  
------
+## Conception
+- [Document de vision](Document-de-vision)
+- [Modèle du domaine](Modèle-du-domaine)
+- [Schémas](Schémas)
+- [Cas d'utilisation - Prototype d'interface](Cas-utilisation-Prototype-interface)
 
-* [[Document de vision|Document de vision]]
-* [[Misc et idees generales|misc]]
-* [[Schémas|Schéma de l'architecture]]
-* [[Photos de la board des composantes|Board et ses composantes]] (Contient 31MB d'images)
-* [[Interface web|Interface web]]
-* [[Documentation pour l'électronique|Électronique]]
-* [[Installation du serveur web|Installation du serveur web]]
+## Côté électronique
+- [Photos du montage](Board-et-ses-composantes)
+- [Communication ESP8266](Communication-ESP8266)
+
+## Côté serveur (backend)
+- [Structure de l'API](Structure-de-l'API)
+
+## Communication API <--> ESP
+- [Liste des commandes pour le ESP](Liste-des-commandes-pour-le-ESP)
+- [Connectivité entre ESP et API (MQTT)](Connectivité-entre-ESP-et-API-(MQTT))
