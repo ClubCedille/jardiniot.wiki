@@ -1,3 +1,6 @@
+## PRENDRE LES CHOSES ICI POUR ÉTOFFER LE README
+
+
 # Contexte dans Cedille
 
 Chaque composante sera libre et à source ouverte. Du design au code, il sera possible de  
@@ -12,3 +15,11 @@ le “jardin” peut être rentable assez rapidement pour un petit foyer.
 Pour Cédille, ce projet est concret. Il sera possible de montrer, physiquement, un projet  
 réalisé dans le club. De plus, de par sa nature, il englobe une multitude de disciplines. Tout le  
 monde peut y trouver son compte. 
+
+# Objectifs
+
+ * Apporter une alternative open source et libre aux nombreuses solutions payantes et propriétaires
+ * Contribuer au développement durable
+ * Fournir un modèle de base sur lequel la communauté peut étendre
+ * Fournir une avenue dans le domaine du jardinage intérieur, aux hackers et aux gens qui aiment construire eux meme leurs choses
+ * Fournir des gabarits de base tout en gardant le modèle extensible permettant à la communauté de fournir leurs propres gabarits
