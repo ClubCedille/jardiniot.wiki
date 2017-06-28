@@ -6,7 +6,7 @@ Lien vers le document du projet dans le Google Drive de CEDILLE: [Cliquez ici](h
 - [Document de vision](Document-de-vision)
 - [Modèle du domaine](https://github.com/ClubCedille/jardiniot/issues/48#issuecomment-309890683)
 - [Schémas](Schémas)
-- [Cas d'utilisation - Prototype d'interface](Cas-utilisation-Prototype-interface)
+- [Cas d'utilisation - Prototype d'interface](https://github.com/ClubCedille/jardiniot/issues/48#issue-235099714)
 
 ## Côté électronique
 - [Photos du montage](Composantes-électroniques)
