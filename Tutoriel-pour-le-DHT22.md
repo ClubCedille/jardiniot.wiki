@@ -1,1 +1,0 @@
-Après avoir installé la bibliothèque `DHT sensor library by Adafruit`, on peut aller dans le menu `File`, puis `Examples` et aller tout en bas pour aller dans la catégorie `DHT sensor library` pour voir les exemples de code source disponibles. 
