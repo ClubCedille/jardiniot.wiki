@@ -28,9 +28,9 @@ Certains senseurs requiert moins de valeurs. Pour les LED du heatsink, il y a tr
 
 Il y a plus d'exemples à voir [ici](https://github.com/ClubCedille/jardiniot/blob/a577e70ead0276eb9f1481cd7bc68513d484a888/jardiniot-emb/arduino/src/main.cpp#L62).
 
-Les valeurs ont été stockées dans des variables afin de montrer l'interprétation (voir commentaires dans le code). Le numéro de la "pin" doit être multiplié par 256 et puis ont doit lui additionner la valeur envoyée sur cette "pin". 
+Les valeurs ont été stockées dans des variables afin de montrer l'interprétation (voir commentaires dans le code). Le numéro de la "pin" doit être multiplié par 256 et puis ont doit lui additionner la valeur envoyée sur cette "pin". Donc pour `11*256+125`, on obtient `2941`.
 
-Pour modifier les valeurs d'un contrôleur, on peut remplacer `a` par `c`. Cette lettre veut dire "**configuration**". 
+Pour **modifier les valeurs** d'un contrôleur, on peut remplacer `a` par `c`. Cette lettre veut dire "configuration". 
 
-Pour effacer un contrôleur, il suffit de faire `id 3 d 2`, où `3` correspond au `id` et `2` au type de senseur à effacer. 
+Pour **effacer** ("deleter") un contrôleur, il suffit de faire `id 3 d 2`, où `3` correspond au `id` et `2` au type de senseur à effacer. 
 
