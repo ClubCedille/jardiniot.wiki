@@ -17,19 +17,19 @@ Table des types de senseurs et moteurs:
 
 Selon [JardinCommand.h](https://github.com/ClubCedille/jardiniot/blob/a577e70ead0276eb9f1481cd7bc68513d484a888/jardiniot-emb/arduino/src/include/command/JardinCommand.h#L12).
 ```
-    Les commandes, qui peuvent être reçues, doivent être du format suivant :
+Les commandes, qui peuvent être reçues, doivent être du format suivant :
 
-    AJOUT :  id (byte) a (CONTROLLER_TYPE) delay i (input1-value1 input2-value2) o (output1 output2)
-    CONFIG: id (byte) c (CONTROLLER_TYPE) delay i (input1-value1 input2-value2) o (output1 output2)
-    DELETE: CONFIG: id (byte) d (CONTROLLER_TYPE)
+AJOUT :  id (byte) a (CONTROLLER_TYPE) delay i (input1-value1 input2-value2) o (output1 output2)
+CONFIG: id (byte) c (CONTROLLER_TYPE) delay i (input1-value1 input2-value2) o (output1 output2)
+DELETE: CONFIG: id (byte) d (CONTROLLER_TYPE)
 ```
 
 Voici un exemple de commande:
 ```
-    short red = 11*256+125;	  // Pin 11 avec intensité de 125
-    short blue = 10*256+160;  // Pin 10 avec intensité de 160
-    short white = 9*256+50;   // Pin 9 avec intensité de 50
-    cm->executeCommand("id 1 a 2 200 i " + String(white) + " " + String(blue) + " " + String(red));
+short red = 11*256+125;	  // Pin 11 avec intensité de 125
+short blue = 10*256+160;  // Pin 10 avec intensité de 160
+short white = 9*256+50;   // Pin 9 avec intensité de 50
+cm->executeCommand("id 1 a 2 200 i " + String(white) + " " + String(blue) + " " + String(red));
 ```
 La commande suivante sera interprétée de la façon suivante:
 
