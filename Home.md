@@ -10,7 +10,7 @@ Lien vers le dossier du projet dans le Google Drive de CEDILLE: [Cliquez ici](ht
 
 ## Côté électronique
 - [Photos du montage](Composantes-électroniques)
-- [Communication ESP8266](Flasher-le-ESP8266)
+- [Protocole de communication](Protocole-de-communication)
 
 ## Côté serveur (backend)
 - [Structure de l'API](Structure-de-l'API)
