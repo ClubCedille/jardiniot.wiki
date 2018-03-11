@@ -1,4 +1,6 @@
-# Types de contrôleurs (pour senseurs et moteurs)
+# Types de contrôleurs
+
+Table des types de senseurs et moteurs:
 
 |Nom         |ID|
 |------------|--|
