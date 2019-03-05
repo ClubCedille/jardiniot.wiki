@@ -49,3 +49,7 @@ GET          |Pas implémenté               |
 PUT          |Pas implémenté               |
 POST         |Pas implémenté               |{blue:INT, white:INT, red:INT, fan:INT}
 DELETE       |Pas implémenté               |
+
+## API back-end
+
+![jardiniot_explanations](https://user-images.githubusercontent.com/6194072/53775301-03ce3780-3ec0-11e9-85c9-a08a0eb93e3f.jpg)
