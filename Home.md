@@ -17,3 +17,6 @@ Lien vers le dossier du projet dans le Google Drive de CEDILLE: [Cliquez ici](ht
 
 ## Communication API <--> ESP
 - [Connectivité entre ESP et API (MQTT)](Connectivité-entre-ESP-et-API-(MQTT))
+
+## Divers
+- [Trophée du Concours des OCTAS 2018](Trophée-du-Concours-des-OCTAS-2018)
